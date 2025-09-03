@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Caramel Café</title>
+  <meta name="description" content="Minimal, mobile-first café website UI" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&family=Playfair+Display:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Caramel Café Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Caramel Café</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#special">Special</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span></button>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#special">Special</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main id="home">
+    <section class="hero">
+      <div class="hero-media">
+        <img loading="eager" src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?q=80&w=1600&auto=format&fit=crop" alt="Warm caramel latte on a table" />
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <div class="eyebrow">Artisan Coffee • Fresh Bakes</div>
+          <h1>Cozy sips, caramel vibes.</h1>
+          <p class="lead">Small-batch brews and oven-fresh bites in the heart of the neighborhood.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#menu">View Menu</a>
+            <a class="btn btn-outline" href="#contact">Reserve</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-title"><span class="dot"></span><h2>About Us</h2></div>
+        <div class="about-card">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1400&auto=format&fit=crop" alt="Barista crafting latte art" />
+          <div>
+            <h3>Slow-crafted, simply delightful</h3>
+            <p>We roast weekly, pour carefully, and keep the menu minimal so the ingredients shine. Our space is designed for calm conversations and quick pick‑me‑ups alike.</p>
+            <p>Open daily, 8am–9pm.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu">
+      <div class="container">
+        <div class="section-title"><span class="dot"></span><h2>Menu Highlights</h2></div>
+        <div class="menu-grid">
+          <!-- Item 1 -->
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1200&auto=format&fit=crop" alt="Cappuccino" />
+            <div class="menu-body">
+              <h3>Cappuccino</h3>
+              <p>Classic balance of espresso, milk and micro-foam.</p>
+              <div class="price-row"><span>8oz</span><span class="price">$4.00</span></div>
+            </div>
+          </article>
+          <!-- Item 2 -->
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1485808191679-5f86510681a2?q=80&w=1200&auto=format&fit=crop" alt="Caramel Latte" />
+            <div class="menu-body">
+              <h3>Caramel Latte</h3>
+              <p>House caramel, double shot, silky steamed milk.</p>
+              <div class="price-row"><span>12oz</span><span class="price">$5.50</span></div>
+            </div>
+          </article>
+          <!-- Item 3 -->
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=1200&auto=format&fit=crop" alt="Brownie" />
+            <div class="menu-body">
+              <h3>Sea-Salt Brownie</h3>
+              <p>Fudgy cocoa square, a hint of espresso, sea salt.</p>
+              <div class="price-row"><span>1 pc</span><span class="price">$3.50</span></div>
+            </div>
+          </article>
+          <!-- Item 4 -->
+          <article class="menu-card">
+            <img loading="lazy" src="C:\Users\dell\Downloads\breaky.jpg" alt="Croissant" />
+            <div class="menu-body">
+              <h3>Butter Croissant</h3>
+              <p>Flaky layers baked every morning, served warm.</p>
+              <div class="price-row"><span>1 pc</span><span class="price">$3.80</span></div>
+            </div>
+          </article>
+          <!-- Item 5 -->
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1461988091159-192b6df7054f?q=80&w=1200&auto=format&fit=crop" alt="Iced Caramel" />
+            <div class="menu-body">
+              <h3>Iced Caramel</h3>
+              <p>Cold brew, caramel ribbon, clinking ice — bliss.</p>
+              <div class="price-row"><span>16oz</span><span class="price">$5.00</span></div>
+            </div>
+          </article>
+          <!-- Item 6 -->
+          <article class="menu-card">
+            <img loading="lazy" src="https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=1200&auto=format&fit=crop" alt="Cheesecake" />
+            <div class="menu-body">
+              <h3>Caramel Cheesecake</h3>
+              <p>Creamy slice with a glossy caramel swirl.</p>
+              <div class="price-row"><span>1 slice</span><span class="price">$4.80</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Special -->
+    <section id="special" class="special">
+      <div class="container">
+        <div class="section-title"><span class="dot"></span><h2>Today’s Special</h2></div>
+        <div class="special-wrap">
+          <h3>Single-Origin Pour Over — Colombia La Palma</h3>
+          <p>Notes of caramel apple, cacao nibs, and orange zest. Limited daily batch.</p>
+          <div style="margin-top:12px; display:flex; gap:10px; flex-wrap: wrap;">
+            <a class="btn btn-primary" href="#contact">Order Pickup</a>
+            <a class="btn btn-outline" href="#menu">See Full Menu</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section id="reviews">
+      <div class="container">
+        <div class="section-title"><span class="dot"></span><h2>What Guests Say</h2></div>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial">“The caramel latte is a hug in a mug. Minimal menu, maximum flavor.”<br><small>— Riya S.</small></blockquote>
+          <blockquote class="testimonial">“Clean design, calm music, strong wifi. My go‑to remote work spot.”<br><small>— Marcus K.</small></blockquote>
+          <blockquote class="testimonial">“Fresh croissants at 8:30 sharp. The baristas remember your name.”<br><small>— Ayesha P.</small></blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <div class="container">
+        <div class="section-title"><span class="dot"></span><h2>Find Us</h2></div>
+        <div class="contact-wrap">
+          <div class="card">
+            <h3>Hours & Address</h3>
+            <p><strong>Daily:</strong> 8:00 AM – 9:00 PM</p>
+            <p><strong>Address:</strong> 12 Market Street, Your City</p>
+            <p><strong>Phone:</strong> (555) 000‑1234</p>
+            <div style="margin-top:10px;">
+              <iframe title="Map" src="https://www.google.com/maps?q=New%20York%20City&output=embed" style="width:100%; height:240px; border:0; border-radius:12px;" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Say Hello</h3>
+            <form class="form" onsubmit="event.preventDefault(); alert('Thanks! We will get back soon.'); this.reset();">
+              <input class="input" type="text" name="name" placeholder="Your name" required>
+              <input class="input" type="email" name="email" placeholder="Email address" required>
+              <textarea class="input" name="message" rows="5" placeholder="Message"></textarea>
+              <button class="btn btn-primary" type="submit">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Caramel Café • Crafted with Ameer X AI</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
